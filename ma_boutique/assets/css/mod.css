@@ -1,0 +1,99 @@
+/* Base identique pour la cohérence */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+div {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    border-bottom: 2px solid #261d5e; /* Orange pour le côté "Edition" */
+    padding-bottom: 10px;
+}
+
+/* Style des messages d'erreur */
+p[style*="color: red"] {
+    background-color: #fce4e4;
+    color: #cc0033 !important;
+    padding: 10px;
+    border-radius: 4px;
+    border-left: 5px solid #cc0033;
+    font-size: 0.9rem;
+}
+
+/* Formulaire */
+form div {
+    margin-bottom: 1.0rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #34495e;
+    font-weight: 400;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #1216f3;
+    outline: none;
+    box-shadow: 0 0 5px rgba(243, 156, 18, 0.2);
+}
+
+/* Bouton Modifier (Orange pour l'action d'édition) */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #1246f3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #5d22e6;
+}
+
+/* Lien Retour */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #7f8c8d;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+a:hover {
+    color: #2c3e50;
+    text-decoration: underline;
+}

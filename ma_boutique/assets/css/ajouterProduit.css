@@ -1,0 +1,107 @@
+/* Configuration Globale */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Conteneur du formulaire */
+.form-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+    color: #1a202c;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* Éléments de formulaire */
+form div {
+    margin-bottom: 5px; /* On réduit car on va utiliser padding/margin sur les labels */
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #4a5568;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+/* Inputs, Textarea et Select */
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    font-size: 1rem;
+    color: #2d3748;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+input:focus, 
+textarea:focus, 
+select:focus {
+    outline: none;
+    border-color: #4299e1;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.15);
+}
+
+/* Spécifique au textarea */
+textarea {
+    resize: vertical; /* Permet d'agrandir seulement en hauteur */
+}
+
+/* Bouton Soumettre */
+button[type="submit"] {
+    width: 100%;
+    background-color: #3182ce;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: #2b6cb0;
+}
+
+/* Lien de retour */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #718096;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+a:hover {
+    color: #2d3748;
+    text-decoration: underline;
+}

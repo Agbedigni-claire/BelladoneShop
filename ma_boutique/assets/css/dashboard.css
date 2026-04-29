@@ -1,0 +1,152 @@
+/* =========================================
+   Styles Spécifiques au Dashboard
+   ========================================= */
+
+.dashboard {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin: 40px 0;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* En-tête du Dashboard */
+.dashboard-header {
+    background-color: #fff;
+    padding: 25px 40px;
+    border-bottom: 1px solid #e1e4e8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.dashboard-header h1 {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin: 0;
+}
+
+/* Navigation du Dashboard */
+.dashboard-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Ajustement des boutons dans le menu pour qu'ils soient plus compacts */
+.dashboard-header nav .btn-primary {
+    padding: 8px 16px; /* Moins de padding que les boutons d'accueil */
+    font-size: 0.9rem;
+    border-radius: 6px; /* Coins un peu moins arrondis (plus "app") */
+    box-shadow: none; /* Pas d'ombre par défaut pour alléger */
+    background-color: #3498db;
+    transition: all 0.2s;
+}
+
+.dashboard-header nav .btn-primary:hover {
+    background-color: #2980b9;
+    transform: translateY(-1px);
+}
+
+/* Style spécifique pour le bouton Déconnexion (le dernier élément) */
+.dashboard-header nav a:last-child {
+    background-color: #e74c3c; /* Rouge */
+    margin-left: 10px; /* Séparation visuelle */
+}
+
+.dashboard-header nav a:last-child:hover {
+    background-color: #c0392b;
+}
+
+/* =========================================
+   Contenu du Dashboard & Messages Flash
+   ========================================= */
+
+.welcome-section {
+    padding: 40px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #eee;
+}
+
+.welcome-section h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #666;
+}
+
+/* Styles pour les messages d'erreur/succès (Flash Messages) */
+/* Supposons que displayFlashMessage() génère une div avec une classe .alert */
+.alert {
+    padding: 15px 20px;
+    margin: 20px 40px 0 40px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-danger, .alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+/* =========================================
+   Responsive Dashboard
+   ========================================= */
+
+@media (max-width: 992px) {
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .dashboard-header nav {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        padding: 20px;
+    }
+
+    .dashboard-header nav {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .dashboard-header nav .btn-primary {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+    
+    .dashboard-header nav a:last-child {
+        margin-left: 0; /* Enlever la marge gauche sur mobile */
+        margin-top: 10px;
+    }
+    
+    .alert {
+        margin: 20px 20px 0 20px;
+    }
+}
